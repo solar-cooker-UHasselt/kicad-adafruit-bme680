@@ -6053,7 +6053,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SPN" "SAM1069-07-ND"
+		(property "SPN" "612-TSW-107-23-G-S-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
