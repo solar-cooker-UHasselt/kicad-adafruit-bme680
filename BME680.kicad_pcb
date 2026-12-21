@@ -3422,7 +3422,7 @@
 		(at 149.12 104.6 -90)
 		(descr "Bosch  LGA, 8 Pin (https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME680-DS001-00.pdf#page=44), generated with kicad-footprint-generator ipc_noLead_generator.py")
 		(tags "Bosch LGA NoLead")
-		(property "Reference" "IC1"
+		(property "Reference" "U1"
 			(at 0 -2.45 270)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5690,7 +5690,7 @@
 		(at 148.875 108)
 		(descr "SMD Solder Jumper, 1x1.5mm Triangular Pads, 0.3mm gap, open")
 		(tags "solder jumper open")
-		(property "Reference" "SJ1"
+		(property "Reference" "JP1"
 			(at 0 1.8 0)
 			(layer "B.SilkS")
 			(hide yes)

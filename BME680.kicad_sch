@@ -7154,7 +7154,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "a9937430-f59c-4ff3-962f-4a9b14cbeafe")
-		(property "Reference" "SJ1"
+		(property "Reference" "JP1"
 			(at 194.818 139.192 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7263,7 +7263,7 @@
 		(instances
 			(project "BME680"
 				(path "/ba694707-55c1-41d4-b2e7-4006a8fc6a7f"
-					(reference "SJ1")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -8710,7 +8710,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5d0a0a2-abad-41a2-b426-7b2020aa3b29")
-		(property "Reference" "IC1"
+		(property "Reference" "U1"
 			(at 102.616 120.142 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8836,7 +8836,7 @@
 		(instances
 			(project "BME680"
 				(path "/ba694707-55c1-41d4-b2e7-4006a8fc6a7f"
-					(reference "IC1")
+					(reference "U1")
 					(unit 1)
 				)
 			)
