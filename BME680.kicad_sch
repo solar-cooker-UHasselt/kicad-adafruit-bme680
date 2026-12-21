@@ -4476,7 +4476,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "041f6066-0993-4911-984c-d7853252a19a")
 		(property "Reference" "U$17"
@@ -5906,7 +5906,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5fac7d3b-cca2-4837-99a7-351ccf96e9b1")
 		(property "Reference" "U$1"
@@ -7119,7 +7119,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a9937430-f59c-4ff3-962f-4a9b14cbeafe")
 		(property "Reference" "SJ1"
