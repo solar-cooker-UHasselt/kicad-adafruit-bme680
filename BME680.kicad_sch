@@ -8427,7 +8427,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPC0603104-100 "
+		(property "SPN" "GPC0603104-100"
 			(at 91.44 68.58 0)
 			(hide yes)
 			(show_name no)

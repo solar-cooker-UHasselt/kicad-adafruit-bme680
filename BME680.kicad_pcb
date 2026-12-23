@@ -879,7 +879,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPC0603104-100 "
+		(property "SPN" "GPC0603104-100"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
