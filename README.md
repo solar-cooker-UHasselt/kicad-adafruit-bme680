@@ -19,6 +19,8 @@ the ambient temperature, humidity and pressure from it over SPI.
 - [Board page](https://solar-cooker-uhasselt.github.io/kicad-adafruit-bme680/): 3D
   renders, drawings, schematic and board PDF, interactive BOM and the BOM CSV for
   Eurocircuits, rebuilt by CI on every push to `main`
+- [Past orders](https://github.com/solar-cooker-UHasselt/kicad-adafruit-bme680/releases): the files of
+  each version we ordered
 - [PCB source](https://github.com/adafruit/Adafruit-BME680-PCB): Adafruit's Eagle files
 - [Adafruit guide](https://learn.adafruit.com/adafruit-bme680-humidity-temperature-barometic-pressure-voc-gas):
   pinout, wiring and Arduino examples
