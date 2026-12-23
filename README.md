@@ -81,6 +81,13 @@ The board is Adafruit's design, by Limor Fried/Ladyada for Adafruit Industries
 ([PCB source](https://github.com/adafruit/Adafruit-BME680-PCB)). The KiCad 10 port is by
 Lowie Van Vyve for the UHasselt solar cooker project.
 
+Changes from Adafruit's design:
+
+- Converted from Eagle to KiCad 10, with the layout rerouted and our logo added
+- No STEMMA QT connectors
+- Single resistors instead of the pack of four
+- Two mounting holes instead of four
+
 Adafruit invests time and resources providing this open source design. Please support
 Adafruit and open-source hardware by purchasing products from
 [Adafruit](https://www.adafruit.com).
