@@ -16,14 +16,13 @@ Changes to the board setup, CI or docs are made and tested in the reference repo
 [kicad-adafruit-ds3231](https://github.com/solar-cooker-UHasselt/kicad-adafruit-ds3231),
 first, then copied here.
 
-Not here yet, unlike ds3231: the Eurocircuits design rules (`.kicad_dru`).
-
 ## Repository map
 
 ```
 BME680.kicad_pro          # project: board setup, pinned libraries, revision
 BME680.kicad_sch          # schematic
 BME680.kicad_pcb          # board layout
+BME680.kicad_dru          # custom DRC rules, a copy from kicad-common (just rules)
 drawing_sheet.kicad_wks   # title block and logos, this repo's own copy
 sym-lib-table             # symbol library: solar_cooker from kicad-common
 fp-lib-table              # footprint library: solar_cooker from kicad-common
@@ -37,14 +36,15 @@ renovate.json             # org Renovate settings, plus the kicad-common submodu
 
 ## Where things live
 
-| To change…                                   | Edit                                                    |
-| -------------------------------------------- | ------------------------------------------------------- |
-| The circuit                                  | `BME680.kicad_sch` in KiCad, then F8 to the board       |
-| Placement, routing, zones                    | `BME680.kicad_pcb` in KiCad                             |
-| An own symbol, footprint or 3D model         | the `kicad-common` repo, then update the submodule here |
-| ERC/DRC in CI, the board page, KiBot outputs | the `kicad-ci` repo, then move its `v1` tag             |
-| Which kicad-ci workflows run, and when       | `.github/workflows/`                                    |
-| Dependency updates                           | `renovate.json`, shared settings in the org's `.github` |
+| To change…                                   | Edit                                                                     |
+| -------------------------------------------- | ------------------------------------------------------------------------ |
+| The circuit                                  | `BME680.kicad_sch` in KiCad, then F8 to the board                        |
+| Placement, routing, zones                    | `BME680.kicad_pcb` in KiCad                                              |
+| An own symbol, footprint or 3D model         | the `kicad-common` repo, then update the submodule here                  |
+| The DRC rules (board maker limits)           | `kicad-common/design-rules/`, then update the submodule and `just rules` |
+| ERC/DRC in CI, the board page, KiBot outputs | the `kicad-ci` repo, then move its `v1` tag                              |
+| Which kicad-ci workflows run, and when       | `.github/workflows/`                                                     |
+| Dependency updates                           | `renovate.json`, shared settings in the org's `.github`                  |
 
 The maintainer edits the schematic and board in KiCad. Agents read the files, run the
 checks, and change text files (`sym-lib-table`, `.kicad_pro` fields, workflows, docs).
@@ -60,7 +60,7 @@ Needs KiCad 10 (`kicad-cli`) and just. `just ci` also needs act and Docker.
 ## Checks
 
 ```bash
-just check   # ERC and DRC with schematic parity, reports in tmp/
+just check   # rules copy current, ERC and DRC with schematic parity, reports in tmp/
 just ci      # the KiBot workflow locally with act, for workflow changes
 ```
 
@@ -78,7 +78,8 @@ Before finishing, re-read the diff and check it follows existing patterns, is mi
 - **kicad-happy.** Use its `kicad` skill for a design review of the schematic and
   board. House rules it does not know are in this file and `.agents/`.
 - **Renovate.** Dashboard in issue #1, PRs open on weekends. It updates the
-  `kicad-common` submodule to its latest `main` (`chore(lib)`). Its PR needs the same
+  `kicad-common` submodule to its latest `main` (`chore(lib)`). When that PR fails on
+  the design rules, run `just rules` on its branch and commit. Its PR needs the same
   approval as any other (see Commit & PR guidelines): a maintainer approves it, or an
   admin merges with `gh pr merge … --admin`.
 - **Lint, through kicad-ci.** `.github/workflows/lint.yml` runs actionlint, with
